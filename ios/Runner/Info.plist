@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>SAR TRACKER PRO needs your location to track search operations</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>SAR TRACKER PRO needs your location for search and rescue operations</string>
+	<key>NSCameraUsageDescription</key>
+	<string>SAR TRACKER PRO needs camera access for evidence documentation</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>SAR TRACKER PRO uses local network for coordination</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_http._tcp</string>
+		<string>_https._tcp</string>
+	</array>
+</dict>
+</plist>
